@@ -1,0 +1,36 @@
+
+# Datasets - never commit
+data/
+*.csv
+*.parquet
+ 
+# Model artifacts
+models/*.pkl
+models/*.joblib
+ 
+# Python
+.venv/
+venv/
+src/__pycache__/
+*.pyc
+*.pyo
+.env
+
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+ 
+# Jupyter
+.ipynb_checkpoints/
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Docker
+*.log
+ 
+
+# VS Code
+.vscode/
